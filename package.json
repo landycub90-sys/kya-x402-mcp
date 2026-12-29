@@ -1,0 +1,39 @@
+{
+  "name": "kya-x402-mcp",
+  "version": "0.1.1",
+  "mcpName": "io.github.landycub90-sys/kya-x402-mcp",
+  "description": "KYA over x402: check a counterparty wallet or ERC-8004 agent on Base before paying it",
+  "type": "module",
+  "exports": "./index.js",
+  "bin": "mcp.js",
+  "files": [
+    "index.js",
+    "mcp.js"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "x402",
+    "mcp",
+    "kya",
+    "know-your-agent",
+    "erc-8004",
+    "agent",
+    "trust",
+    "base"
+  ],
+  "homepage": "https://api.kyax402.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/landycub90-sys/kya-x402-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@x402/evm": "^2.35.0",
+    "@x402/fetch": "^2.35.0",
+    "viem": "^2.58.0",
+    "zod": "^4.6.7"
+  }
+}
